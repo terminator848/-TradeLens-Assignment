@@ -1,0 +1,21 @@
+date,rule_id,detail
+2026-09-07,R1,6 trades (limit 5)
+2026-09-07,R2,daily P&L -67521.57 INR (loss limit 20000)
+2026-09-07,R3,trade mt5-50059404 closed after 2 consecutive losses (limit 2)
+2026-09-08,R1,6 trades (limit 5)
+2026-09-09,R1,9 trades (limit 5)
+2026-09-09,R3,trade mt5-50059581 closed after 2 consecutive losses (limit 2)
+2026-09-10,R4,1 MT5 trade(s) exceeded lot limit 2.0
+2026-09-11,R1,6 trades (limit 5)
+2026-09-11,R4,1 MT5 trade(s) exceeded lot limit 2.0
+2026-09-14,R2,daily P&L -25957.93 INR (loss limit 20000)
+2026-09-15,R1,7 trades (limit 5)
+2026-09-15,R2,daily P&L -25621.91 INR (loss limit 20000)
+2026-09-15,R3,trade mt5-50060003 closed after 2 consecutive losses (limit 2)
+2026-09-16,R2,daily P&L -56503.82 INR (loss limit 20000)
+2026-09-16,R3,trade mt5-50060042 closed after 2 consecutive losses (limit 2)
+2026-09-16,R4,1 MT5 trade(s) exceeded lot limit 2.0
+2026-09-17,R1,7 trades (limit 5)
+2026-09-17,R2,daily P&L -52994.90 INR (loss limit 20000)
+2026-09-17,R4,2 MT5 trade(s) exceeded lot limit 2.0
+2026-09-18,R4,1 MT5 trade(s) exceeded lot limit 2.0
