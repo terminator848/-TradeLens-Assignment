@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TradeLens
 
 TradeLens combines MetaTrader 5 CSV exports and Indian broker Excel P&L statements into a normalized trade ledger, calculates performance, checks discipline rules and writes a short report.
@@ -32,3 +33,7 @@ pytest -q
 
 ## Improvements with more time
 Add structured logging and a validation report for malformed source rows; support additional broker export layouts and currencies; add property-based tests; and optionally support an LLM provider behind a timeout and a deterministic offline fallback.
+=======
+# -TradeLens-Assignment
+ TradeLens assignment - processed 60 unique trades
+>>>>>>> b645780d1a960c36f27f85f63abcd07b90a50fa2
